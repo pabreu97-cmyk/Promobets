@@ -1,0 +1,254 @@
+Promobets-site
+<!DOCTYPE html>
+<html lang="pt-BR" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promobets - Casa de Apostas Online</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 50%, #60a5fa 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="h-full bg-gray-50">
+    <header class="gradient-bg text-white shadow-lg">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center">
+                        <span class="text-blue-600 font-bold text-xl">P</span>
+                    </div>
+                    <h1 class="text-2xl font-bold">Promobets</h1>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#" class="hover:text-blue-200 transition-colors">Esportes</a>
+                    <a href="#" class="hover:text-blue-200 transition-colors">Cassino</a>
+                    <a href="#" class="hover:text-blue-200 transition-colors">Promoções</a>
+                    <a href="#" class="hover:text-blue-200 transition-colors">Suporte</a>
+                </div>
+                <div class="flex space-x-3">
+                    <button class="bg-white text-blue-600 px-4 py-2 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                        Entrar
+                    </button>
+                    <button class="bg-yellow-500 text-white px-4 py-2 rounded-lg font-semibold hover:bg-yellow-600 transition-colors">
+                        Cadastrar
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="gradient-bg text-white py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-5xl font-bold mb-6">Bem-vindo ao Promobets</h2>
+                <p class="text-xl mb-8 max-w-2xl mx-auto">A melhor casa de apostas online do Brasil. Apostas esportivas, cassino ao vivo e as melhores odds do mercado!</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-yellow-500 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-yellow-600 transition-colors">
+                        Começar a Apostar
+                    </button>
+                    <button class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors">
+                        Ver Promoções
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <h3 class="text-3xl font-bold text-center text-gray-800 mb-12">Por que escolher o Promobets?</h3>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center card-hover bg-gray-50 p-8 rounded-xl">
+                        <div class="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-white text-2xl">⚽</span>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3 text-gray-800">Melhores Odds</h4>
+                        <p class="text-gray-600">Oferecemos as odds mais competitivas do mercado para maximizar seus ganhos.</p>
+                    </div>
+                    <div class="text-center card-hover bg-gray-50 p-8 rounded-xl">
+                        <div class="w-16 h-16 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-white text-2xl">💰</span>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3 text-gray-800">Pagamento Rápido</h4>
+                        <p class="text-gray-600">Saques processados em até 24 horas. Sua vitória na sua conta rapidamente.</p>
+                    </div>
+                    <div class="text-center card-hover bg-gray-50 p-8 rounded-xl">
+                        <div class="w-16 h-16 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-white text-2xl">🎰</span>
+                        </div>
+                        <h4 class="text-xl font-semibold mb-3 text-gray-800">Cassino Completo</h4>
+                        <p class="text-gray-600">Slots, roleta, blackjack e muito mais. Diversão garantida 24/7.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Promotions Section -->
+        <section class="py-16 bg-gradient-to-r from-yellow-400 to-orange-500">
+            <div class="container mx-auto px-6 text-center">
+                <h3 class="text-3xl font-bold text-white mb-8">Promoções Imperdíveis</h3>
+                <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <div class="bg-white rounded-xl p-8 shadow-lg">
+                        <h4 class="text-2xl font-bold text-gray-800 mb-4">Bônus de Boas-vindas</h4>
+                        <p class="text-4xl font-bold text-blue-600 mb-2">100%</p>
+                        <p class="text-gray-600 mb-4">Até R$ 500 no primeiro depósito</p>
+                        <button class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+                            Resgatar Agora
+                        </button>
+                    </div>
+                    <div class="bg-white rounded-xl p-8 shadow-lg">
+                        <h4 class="text-2xl font-bold text-gray-800 mb-4">Cashback Semanal</h4>
+                        <p class="text-4xl font-bold text-green-600 mb-2">10%</p>
+                        <p class="text-gray-600 mb-4">De volta nas suas perdas</p>
+                        <button class="bg-green-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors">
+                            Saiba Mais
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sports Section -->
+        <section class="py-16 bg-white">
+            <div class="container mx-auto px-6">
+                <h3 class="text-3xl font-bold text-center text-gray-800 mb-12">Aposte nos Seus Esportes Favoritos</h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                    <div class="text-center p-6 bg-gray-50 rounded-xl hover:bg-blue-50 transition-colors cursor-pointer">
+                        <div class="text-4xl mb-3">⚽</div>
+                        <p class="font-semibold text-gray-800">Futebol</p>
+                    </div>
+                    <div class="text-center p-6 bg-gray-50 rounded-xl hover:bg-blue-50 transition-colors cursor-pointer">
+                        <div class="text-4xl mb-3">🏀</div>
+                        <p class="font-semibold text-gray-800">Basquete</p>
+                    </div>
+                    <div class="text-center p-6 bg-gray-50 rounded-xl hover:bg-blue-50 transition-colors cursor-pointer">
+                        <div class="text-4xl mb-3">🎾</div>
+                        <p class="font-semibold text-gray-800">Tênis</p>
+                    </div>
+                    <div class="text-center p-6 bg-gray-50 rounded-xl hover:bg-blue-50 transition-colors cursor-pointer">
+                        <div class="text-4xl mb-3">🏐</div>
+                        <p class="font-semibold text-gray-800">Vôlei</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="gradient-bg text-white py-16">
+            <div class="container mx-auto px-6 text-center">
+                <h3 class="text-3xl font-bold mb-6">Pronto para Começar?</h3>
+                <p class="text-xl mb-8 max-w-2xl mx-auto">Cadastre-se agora e receba seu bônus de boas-vindas. É rápido, seguro e fácil!</p>
+                <button class="bg-yellow-500 text-white px-10 py-4 rounded-lg text-xl font-semibold hover:bg-yellow-600 transition-colors">
+                    Criar Conta Grátis
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold">P</span>
+                        </div>
+                        <h4 class="text-xl font-bold">Promobets</h4>
+                    </div>
+                    <p class="text-gray-400">A melhor experiência em apostas online do Brasil.</p>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Produtos</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Apostas Esportivas</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Cassino Online</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Cassino Ao Vivo</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Suporte</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Central de Ajuda</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Chat Online</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contato</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="font-semibold mb-4">Legal</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Termos de Uso</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Política de Privacidade</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Jogo Responsável</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 Promobets. Todos os direitos reservados. | +18 | Jogue com responsabilidade.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+        // Add click handlers for buttons (demo functionality)
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // Create a temporary success message
+                const message = document.createElement('div');
+                message.className = 'fixed top-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg z-50';
+                message.textContent = 'Funcionalidade em desenvolvimento - Esta é uma demonstração';
+                document.body.appendChild(message);
+                
+                // Remove message after 3 seconds
+                setTimeout(() => {
+                    message.remove();
+                }, 3000);
+            });
+        });
+
+        // Add hover effects to sport cards
+        document.querySelectorAll('.cursor-pointer').forEach(card => {
+            card.addEventListener('click', function() {
+                const sport = this.querySelector('p').textContent;
+                
+                const message = document.createElement('div');
+                message.className = 'fixed top-4 right-4 bg-blue-500 text-white px-6 py-3 rounded-lg shadow-lg z-50';
+                message.textContent = `Apostas de ${sport} - Em breve!`;
+                document.body.appendChild(message);
+                
+                setTimeout(() => {
+                    message.remove();
+                }, 3000);
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'990a3671259201ac',t:'MTc2MDgxMzMzNS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
